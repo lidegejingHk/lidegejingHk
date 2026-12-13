@@ -20,3 +20,17 @@
 ## 联系
 
 - GitHub：[@lidegejingHk](https://github.com/lidegejingHk)
+---
+
+## English
+
+Hi, I'm 李德戈景. A full-stack developer who enjoys turning ideas into small tools: macOS enhancements, developer productivity tools, and web services.
+
+| Project | Description |
+| --- | --- |
+| [desktop-lyric-overlay](https://github.com/lidegejingHk/desktop-lyric-overlay) | macOS overlay that pins the current song's lyrics on your desktop — draggable, lockable, and click-through |
+| [koa_service](https://github.com/lidegejingHk/koa_service) | Koa-based Node.js service with a Docker deployment tutorial |
+| [family_oriented_project](https://github.com/lidegejingHk/family_oriented_project) | WeChat mini program built with cloud development (2020 Cloud Dev Challenge) |
+| [python_service](https://github.com/lidegejingHk/python_service) | Python web service practice project |
+
+Contact: [@lidegejingHk](https://github.com/lidegejingHk)
